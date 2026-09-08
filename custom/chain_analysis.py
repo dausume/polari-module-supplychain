@@ -1,6 +1,6 @@
 """
 @cross-cutting
-@module supplychain.chain_analysis
+@module supplychain.custom.chain_analysis
 @tags @xc:bindings
 
 chain-1 analysis — roll a SupplyChainDefinition up into one ledger:

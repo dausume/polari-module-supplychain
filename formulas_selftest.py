@@ -1,18 +1,18 @@
 """
-@module supplychain.selftest_formulas
+@module supplychain.formulas_selftest
 
 src-2 selftests: requirement coverage (cited candidates + honest
 research gaps), formula costing against the REAL 2026-07-28 citations
 (exact math), feasibility refusals, the cheapest-blend optimizer, and
 the material-cost-per-kg scoring-term block.
 
-Run from polari-framework/: python3 -m supplychain.selftest_formulas
+Run from polari-framework/: python3 -m supplychain.formulas_selftest
 """
 
 import json
 import types
 
-from supplychain.formula_analysis import (
+from supplychain.custom.formula_analysis import (
     cascaded_cost, cheapest_blend, effective_unit_price,
     formula_cost, formulas_catalog, make_cost,
     product_cost_comparison, requirement_coverage,

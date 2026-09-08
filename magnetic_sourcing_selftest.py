@@ -1,5 +1,5 @@
 """
-@module supplychain.selftest_magnetic_sourcing
+@module supplychain.magnetic_sourcing_selftest
 
 mag-1 selftests: the magnetic-materials sourcing layer — pottery-
 channel hexaferrite feedstocks, currency-refusal honesty, the six
@@ -7,15 +7,15 @@ magnetic recipes costing through the cascade, and the make-vs-buy
 benchmarks (ring magnets, sintered toroids).
 
 Run from polari-framework/:
-    python3 -m supplychain.selftest_magnetic_sourcing
+    python3 -m supplychain.magnetic_sourcing_selftest
 """
 
 import types
 
-from supplychain.formula_analysis import (
+from supplychain.custom.formula_analysis import (
     cascaded_cost, formula_cost, requirement_coverage,
 )
-from supplychain.sourcing_analysis import normalized_price
+from supplychain.custom.sourcing_analysis import normalized_price
 from supplychain.sourcing_seed import (
     SEED_PRICE_CITATIONS, SEED_PRODUCT_FORMULAS,
     SEED_PRODUCT_REQUIREMENTS, SEED_SOURCE_POLICIES,

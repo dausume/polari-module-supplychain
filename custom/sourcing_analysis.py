@@ -1,5 +1,5 @@
 """
-@module supplychain.sourcing_analysis
+@module supplychain.custom.sourcing_analysis
 
 Duck-typed analysis over the sourcing rows: normalize cited prices,
 rank sources by the active preference policy, compare prices across

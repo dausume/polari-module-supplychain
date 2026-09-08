@@ -1,5 +1,5 @@
 """
-@module supplychain.formula_analysis
+@module supplychain.custom.formula_analysis
 
 Product formulas costed from CITED prices (src-2): requirement
 coverage (every candidate per role, cited or research-gap), blend
@@ -13,7 +13,7 @@ Stdlib only; duck-typed over manager.objectTables.
 
 import json
 
-from supplychain.sourcing_analysis import (
+from supplychain.custom.sourcing_analysis import (
     _loads, _named, _rows, price_compare,
 )
 

@@ -1,17 +1,17 @@
 """
-@module supplychain.selftest_molds
+@module supplychain.molds_selftest
 
 mold-1 selftests: strategy economics over the cited stack (wax vs
 geopolymer-cast vs ceramic-fired), the mandatory-release-agent and
 slip-casting honesty, the crush-to-aggregate credit, and the fleet
 report that replaces cycle-life estimates with measured retirements.
 
-Run from polari-framework/: python3 -m supplychain.selftest_molds
+Run from polari-framework/: python3 -m supplychain.molds_selftest
 """
 
 import types
 
-from supplychain.mold_analysis import (
+from supplychain.custom.mold_analysis import (
     mold_fleet_report, mold_strategy_compare,
 )
 from supplychain.sourcing_seed import (

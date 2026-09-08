@@ -3,7 +3,7 @@ Selftest — chain-1: bio supply-chain rollup (materials + food + carbon),
 carbon balance, and dependency check.
 
 Run from polari-framework/:
-    python3 -m supplychain.selftest_chain
+    python3 -m supplychain.chain_selftest
 
 Covers: the inventory aggregates outputs by kind (materials/food/carbon/
 nutrient) across all nodes; carbon balance sums sinks vs sources and
@@ -15,7 +15,7 @@ honest refusals.
 
 from types import SimpleNamespace
 
-from supplychain.chain_analysis import (
+from supplychain.custom.chain_analysis import (
     carbon_balance, chain_inventory, dependency_check,
 )
 from supplychain.chain_seed import (

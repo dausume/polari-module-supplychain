@@ -1,5 +1,5 @@
 """
-@module supplychain.reclaim_analysis
+@module supplychain.custom.reclaim_analysis
 
 Wax reclaim economics (wp-r): melt the printed mold off the cured
 geopolymer piece, wash + filter, blend with virgin makeup, print the
@@ -20,8 +20,8 @@ Duck-typed over manager.objectTables; virgin wax cost comes from the
 cited formula stack (cascaded), so the whole loop stays auditable.
 """
 
-from supplychain.formula_analysis import _best_unit_price, make_cost
-from supplychain.sourcing_analysis import _rows
+from supplychain.custom.formula_analysis import _best_unit_price, make_cost
+from supplychain.custom.sourcing_analysis import _rows
 
 #: Engineering priors — estimates until WaxReclaimBatch data lands.
 RECLAIM_DEFAULTS = {

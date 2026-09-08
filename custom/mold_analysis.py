@@ -1,5 +1,5 @@
 """
-@module supplychain.mold_analysis
+@module supplychain.custom.mold_analysis
 
 Mold-strategy economics (mold-1, Dustin 2026-07-28): what should the
 mold BE — printed wax, cast geopolymer, or fired ceramic — and what
@@ -25,8 +25,8 @@ Materials-honesty ledger:
 Duck-typed; every cost resolves through the cited/cascaded stack.
 """
 
-from supplychain.formula_analysis import _best_unit_price, make_cost
-from supplychain.sourcing_analysis import _rows
+from supplychain.custom.formula_analysis import _best_unit_price, make_cost
+from supplychain.custom.sourcing_analysis import _rows
 
 #: Engineering priors, every one FLAGGED until lifecycle rows land.
 MOLD_STRATEGY_PRIORS = {

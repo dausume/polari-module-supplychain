@@ -1,5 +1,5 @@
 """
-@module supplychain.selftest_sourcing
+@module supplychain.sourcing_selftest
 
 src-1 selftests: the preference ladder over overlap-capable flags,
 unit normalization, cross-source price comparison (spread + what
@@ -7,13 +7,13 @@ preference costs), preferred-source with develop-the-potential
 suggestions, citation honesty, and scenario price drift against the
 REAL 2026-07-28 citations.
 
-Run from polari-framework/: python3 -m supplychain.selftest_sourcing
+Run from polari-framework/: python3 -m supplychain.sourcing_selftest
 """
 
 import json
 import types
 
-from supplychain.sourcing_analysis import (
+from supplychain.custom.sourcing_analysis import (
     normalized_price, preferred_source, price_compare, rank_source,
     scenario_price_drift, source_catalog,
 )

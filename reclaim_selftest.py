@@ -1,17 +1,17 @@
 """
-@module supplychain.selftest_reclaim
+@module supplychain.reclaim_selftest
 
 wp-r selftests: the wax melt-off loopback economics (steady state +
 cycle curve over cited costs, estimate honesty, refusals) and the
 WaxReclaimBatch pool report that will replace the estimates with
 measured recovery ratios.
 
-Run from polari-framework/: python3 -m supplychain.selftest_reclaim
+Run from polari-framework/: python3 -m supplychain.reclaim_selftest
 """
 
 import types
 
-from supplychain.reclaim_analysis import (
+from supplychain.custom.reclaim_analysis import (
     reclaim_cycle_curve, reclaim_pool_report, reclaim_steady_state,
 )
 from supplychain.sourcing_seed import (
